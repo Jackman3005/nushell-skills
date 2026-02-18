@@ -1,0 +1,14 @@
+{
+  "name": "nushell-skills",
+  "version": "1.0.0",
+  "description": "Nushell scripting and shell configuration skills: structured data pipelines, cross-platform scripting, modules, testing, and interactive shell setup",
+  "author": {
+    "name": "Jackman3005"
+  },
+  "repository": "https://github.com/Jackman3005/nushell-skills",
+  "license": "MIT",
+  "keywords": ["nushell", "shell", "scripting", "structured-data", "cross-platform"],
+  "skills": [
+    "./skills/nushell"
+  ]
+}
