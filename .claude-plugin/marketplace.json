@@ -1,0 +1,21 @@
+{
+  "name": "nushell-skills",
+  "owner": {
+    "name": "Jackman3005"
+  },
+  "metadata": {
+    "description": "Nushell skills for Claude Code and other agent platforms",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nushell-skills",
+      "source": "./",
+      "description": "Nushell scripting and shell configuration skills: structured data pipelines, cross-platform scripting, modules, testing, and interactive shell setup",
+      "version": "1.0.0",
+      "category": "language",
+      "keywords": ["nushell", "shell", "scripting", "structured-data", "cross-platform"],
+      "license": "MIT"
+    }
+  ]
+}

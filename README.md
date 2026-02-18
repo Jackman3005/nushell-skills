@@ -42,10 +42,11 @@ The skill uses progressive disclosure to keep context efficient:
 
 ### As a Claude Code Plugin (recommended)
 
-Install directly from GitHub using the `/plugin` slash command inside Claude Code:
+Run these two commands inside Claude Code:
 
 ```
-/plugin install github:Jackman3005/nushell-skills
+/plugin marketplace add Jackman3005/nushell-skills
+/plugin install nushell-skills@nushell-skills
 ```
 
 That's it -- Claude will automatically discover and use the Nushell skill when relevant.
